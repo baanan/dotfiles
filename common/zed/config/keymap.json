@@ -13,15 +13,15 @@
     "context": "Dock",
     "bindings": {
       // managing docks
-      "ctrl-shift-q": "workspace::CloseActiveDock",
-    },
+      "ctrl-shift-q": "workspace::CloseActiveDock"
+    }
   },
   {
     "context": "Pane",
     "bindings": {
       // managing docks
-      "ctrl-shift-q": "pane::CloseAllItems",
-    },
+      "ctrl-shift-q": "pane::CloseAllItems"
+    }
   },
   {
     "context": "VimControl || !vim_mode && !CommandPalette && !BufferSearchBar",
@@ -53,13 +53,13 @@
         "task::Spawn",
         {
           "task_name": "bacon",
-          "reveal_target": "center",
-        },
-      ],
-    },
+          "reveal_target": "center"
+        }
+      ]
+    }
   },
   {
-    "context": "VimControl || !vim_mode && !CommandPalette && !BufferSearchBar && !Terminal && !renaming",
+    "context": "VimControl || !vim_mode && !CommandPalette && !BufferSearchBar && !Terminal && !renaming && !editing",
     "bindings": {
       // telescope
       "space space": "file_finder::Toggle",
@@ -77,8 +77,8 @@
         "task::Spawn",
         {
           "task_name": "bacon",
-          "reveal_target": "center",
-        },
+          "reveal_target": "center"
+        }
       ],
       "space b c": [
         "action::Sequence",
@@ -88,12 +88,12 @@
             "task::Spawn",
             {
               "task_name": "bacon",
-              "reveal_target": "center",
-            },
-          ],
-        ],
-      ],
-    },
+              "reveal_target": "center"
+            }
+          ]
+        ]
+      ]
+    }
   },
   // normal mode
   {
@@ -103,8 +103,8 @@
       "^": "vim::StartOfLine",
       "Y": "vim::YankToEndOfLine",
       "D": "vim::DeleteToEndOfLine",
-      "C": "vim::ChangeToEndOfLine",
-    },
+      "C": "vim::ChangeToEndOfLine"
+    }
   },
   // project panel
   {
@@ -118,8 +118,8 @@
       "p": "project_panel::Paste",
       "r": "project_panel::Rename",
       "q": "workspace::CloseActiveDock",
-      "H": "project_panel::ToggleHideHidden",
-    },
+      "H": "project_panel::ToggleHideHidden"
+    }
   },
   // subwords
   {
@@ -128,22 +128,22 @@
       "space w": "vim::NextSubwordStart",
       // "space b": "vim::PreviousSubwordStart",
       // "space e": "vim::NextSubwordEnd",
-      "space g e": "vim::PreviousSubwordEnd",
-    },
+      "space g e": "vim::PreviousSubwordEnd"
+    }
   },
   // sneak
   {
     "context": "vim_mode == normal || vim_mode == visual",
     "bindings": {
       "s": "vim::PushSneak",
-      "shift-s": "vim::PushSneakBackward",
-    },
+      "shift-s": "vim::PushSneakBackward"
+    }
   },
   // typst
   {
     "context": "vim_mode == insert && extension == typ",
     "bindings": {
-      "m k": ["workspace::SendKeystrokes", "$"],
-    },
-  },
+      "m k": ["workspace::SendKeystrokes", "$"]
+    }
+  }
 ]
