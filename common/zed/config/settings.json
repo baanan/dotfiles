@@ -65,6 +65,11 @@
         },
         {
           "paths": [
+            "/cs/home/stu/craigbh/temp/compilers-main"
+          ]
+        },
+        {
+          "paths": [
             "/cs/home/stu/craigbh/temp/cs432-decaf-compilier-p2"
           ]
         }
@@ -102,12 +107,12 @@
     "metrics": false,
   },
   "icon_theme": {
-    "mode": "dark",
+    "mode": "light",
     "light": "Catppuccin Latte",
     "dark": "Catppuccin Frappé",
   },
   "theme": {
-    "mode": "dark",
+    "mode": "light",
     "light": "Catppuccin Latte",
     "dark": "Tokyo Night Moon",
   },
