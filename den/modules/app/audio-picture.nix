@@ -12,23 +12,27 @@
     ];
 
     homeManager = { pkgs, ... }: {
-      home.packages = with pkgs; [
-        obsidian
-        gimp
-        ffmpeg
-        anki
-        spotdl
-        presenterm
+      home.packages =
+        with pkgs;
+        let
+          # FIXME: remove the gst stuff once `af461c4` is added
+          gthumb-fixed = gthumb.overrideAttrs (oldAttrs: {
+            buildInputs = (oldAttrs.buildInputs or [ ]) ++ [
+              gst_all_1.gst-plugins-base
+              gst_all_1.gst-plugins-rs
+            ];
+          });
+        in
+        [
+          obsidian
+          gimp
+          ffmpeg
+          anki
+          spotdl
+          presenterm
 
-        # FIXME: remove the gst stuff once `af461c4` is added
-        gthumb.overrideAttrs
-        (oldAttrs: {
-          buildInputs = (oldAttrs.buildInputs or [ ]) ++ [
-            gst_all_1.gst-plugins-base
-            gst_all_1.gst-plugins-rs
-          ];
-        })
-      ];
+          gthumb-fixed
+        ];
 
       services.flatpak.packages = [
         "com.github.johnfactotum.Foliate"
