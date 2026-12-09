@@ -21,9 +21,13 @@
         presenterm
 
         # FIXME: remove the gst stuff once `af461c4` is added
-        gthumb
-        gst_all_1.gst-plugins-base
-        gst_all_1.gst-plugins-rs
+        gthumb.overrideAttrs
+        (oldAttrs: {
+          buildInputs = (oldAttrs.buildInputs or [ ]) ++ [
+            gst_all_1.gst-plugins-base
+            gst_all_1.gst-plugins-rs
+          ];
+        })
       ];
 
       services.flatpak.packages = [
