@@ -17,7 +17,7 @@
           ];
           favorite-apps = [
             "firefox.desktop"
-            "vesktop.desktop"
+            "com.discord.libdiscord.desktop"
             "com.mitchellh.ghostty.desktop"
             "org.gnome.Nautilus.desktop"
           ];
