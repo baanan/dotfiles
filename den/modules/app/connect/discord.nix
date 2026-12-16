@@ -13,7 +13,7 @@
   den.aspects.connect.discord = {
     includes = [
       (den.batteries.unfree [
-        "discord-phoenix"
+        "discord-phoenix-unwrapped"
       ])
     ];
 
