@@ -15,6 +15,7 @@
       (den.batteries.unfree [
         "discord-phoenix"
         "discord-phoenix-unwrapped"
+        "discord-phoenix-payload"
       ])
     ];
 
