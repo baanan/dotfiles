@@ -1,9 +1,13 @@
-{ den, ... }:
+{ den, inputs, ... }:
 {
   den.aspects.connect = {
     includes = [
       den.aspects.connect.discord
     ];
+  };
+
+  flake-file.inputs = {
+    nixcord.url = "github:4evy/nixcord";
   };
 
   den.aspects.connect.discord = {
@@ -14,6 +18,8 @@
     ];
 
     homeManager = { ... }: {
+      imports = [ inputs.nixcord.homeModules.nixcord ];
+
       programs.nixcord = {
         enable = true;
 
