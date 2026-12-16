@@ -8,12 +8,13 @@
 
   den.aspects.connect = {
     includes = [
-      (den.batteries.unfree [ "google-chrome" ])
+      (den.batteries.unfree [
+        "google-chrome"
+      ])
     ];
 
     homeManager = { pkgs, ... }: {
       home.packages = [
-        pkgs.vesktop
         pkgs.google-chrome
       ];
     };
