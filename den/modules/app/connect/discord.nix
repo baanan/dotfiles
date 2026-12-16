@@ -16,6 +16,7 @@
         "discord-phoenix"
         "discord-phoenix-unwrapped"
         "discord-phoenix-payload"
+        "discord-phoenix-icons"
       ])
     ];
 
