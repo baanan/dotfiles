@@ -20,6 +20,7 @@
             buildInputs = (oldAttrs.buildInputs or [ ]) ++ [
               gst_all_1.gst-plugins-base
               gst_all_1.gst-plugins-rs
+              giflib
             ];
           });
         in
